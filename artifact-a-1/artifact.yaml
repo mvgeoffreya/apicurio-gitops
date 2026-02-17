@@ -1,0 +1,12 @@
+$type: artifact-v0
+registryId: dev
+groupId: namespace-a
+id: artifact-a-1
+versions:
+  - id: 1
+    globalId: 1
+    contentFile: greeting-with-pii-1.avsc
+rules:
+  - type: VALIDITY
+    enabled: true
+    config: SYNTAX

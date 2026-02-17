@@ -1,0 +1,5 @@
+$type: content-v0
+registryId: dev
+id: 1
+contentHash: a9ce3573e8fc8fba7c6405b58d1b3eed95f2faeadc9efebfe07b086826f75d4b
+dataFile: ./greeting-with-pii-1.avsc
